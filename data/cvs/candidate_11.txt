@@ -1,0 +1,51 @@
+CANDIDATE 11
+MACHINE LEARNING DEVELOPER
+
+PROFESSIONAL SUMMARY
+
+Machine Learning Developer with 3 years of experience working on
+machine learning and data processing projects. Strong experience
+with Python, Pandas, NumPy, Scikit-learn, and model evaluation.
+
+EDUCATION
+
+Bachelor of Computer Science
+XYZ University
+2022
+
+PROFESSIONAL EXPERIENCE
+
+Machine Learning Developer
+Intelligent Systems Ltd
+2023 - Present
+
+- Developed machine learning models using Python.
+- Prepared and cleaned datasets.
+- Used Pandas and NumPy for data manipulation.
+- Built predictive models using Scikit-learn.
+- Evaluated model performance.
+- Performed feature engineering.
+- Created reusable data preprocessing workflows.
+- Worked with SQL databases.
+- Documented machine learning experiments.
+
+TECHNICAL SKILLS
+
+Python
+Machine Learning
+Pandas
+NumPy
+Scikit-learn
+SQL
+Data Preprocessing
+Model Evaluation
+Feature Engineering
+Docker
+
+SOFT SKILLS
+
+Analytical Thinking
+Problem Solving
+Research
+Communication
+Teamwork

@@ -1,0 +1,46 @@
+CANDIDATE 10
+BUSINESS INTELLIGENCE ANALYST
+
+PROFESSIONAL SUMMARY
+
+Business Intelligence Analyst with 2 years of experience in
+reporting, business data analysis, and dashboard development.
+Strong knowledge of Microsoft Excel, SQL, and Power BI with
+basic Python knowledge.
+
+EDUCATION
+
+Bachelor of Business Analytics
+ABC University
+2023
+
+PROFESSIONAL EXPERIENCE
+
+Business Intelligence Analyst
+Business Insights Ltd
+2024 - Present
+
+- Developed business reports using Microsoft Excel.
+- Created SQL queries to extract business information.
+- Built Power BI dashboards.
+- Prepared data for management reporting.
+- Monitored key business performance indicators.
+- Identified trends in sales and operational data.
+- Communicated findings to business stakeholders.
+- Used basic Python for data manipulation.
+
+TECHNICAL SKILLS
+
+Microsoft Excel
+SQL
+Power BI
+Python
+Data Analysis
+Data Visualization
+
+SOFT SKILLS
+
+Communication
+Analytical Thinking
+Problem Solving
+Teamwork

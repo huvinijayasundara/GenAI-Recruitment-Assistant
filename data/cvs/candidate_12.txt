@@ -1,0 +1,48 @@
+CANDIDATE 12
+PYTHON DEVELOPER
+
+PROFESSIONAL SUMMARY
+
+Python Developer with 2 years of experience developing backend
+applications and REST APIs. Experienced in Python, SQL, Git,
+object-oriented programming, and software development.
+
+EDUCATION
+
+Bachelor of Information Technology
+ABC University
+2023
+
+PROFESSIONAL EXPERIENCE
+
+Python Developer
+Software Solutions Ltd
+2024 - Present
+
+- Developed Python backend applications.
+- Built REST APIs for internal and external services.
+- Used SQL to work with relational databases.
+- Applied object-oriented programming principles.
+- Used Git for source code management.
+- Debugged and tested software applications.
+- Participated in code reviews.
+- Collaborated with software development teams.
+- Maintained existing Python applications.
+
+TECHNICAL SKILLS
+
+Python
+SQL
+Git
+REST APIs
+Object-Oriented Programming
+Software Development
+Django
+PostgreSQL
+
+SOFT SKILLS
+
+Problem Solving
+Communication
+Teamwork
+Attention to Detail

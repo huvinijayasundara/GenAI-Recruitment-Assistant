@@ -1,0 +1,42 @@
+JOB TITLE: Software Engineer
+
+COMPANY: Example Technology Company
+
+JOB TYPE: Full-time
+
+EXPERIENCE REQUIRED:
+2-4 years
+
+EDUCATION:
+Bachelor's degree in Computer Science, Software Engineering,
+Information Technology, or a related field.
+
+REQUIRED TECHNICAL SKILLS:
+- Python
+- SQL
+- Git
+- REST APIs
+- Object-oriented programming
+- Software development
+
+PREFERRED SKILLS:
+- FastAPI
+- Django
+- Docker
+- AWS
+- PostgreSQL
+
+RESPONSIBILITIES:
+- Design and develop software applications.
+- Build REST APIs.
+- Write maintainable Python code.
+- Work with relational databases.
+- Debug and test applications.
+- Participate in code reviews.
+- Collaborate with development teams.
+
+SOFT SKILLS:
+- Problem solving
+- Communication
+- Teamwork
+- Attention to detail

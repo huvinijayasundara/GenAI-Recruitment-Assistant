@@ -1,0 +1,49 @@
+CANDIDATE 09
+SOFTWARE DEVELOPER
+
+PROFESSIONAL SUMMARY
+
+Software Developer with 2 years of professional experience
+developing Python web applications and REST APIs. Experienced with
+Django, Git, SQL, PostgreSQL, and AWS.
+
+EDUCATION
+
+Bachelor of Information Technology
+XYZ University
+2023
+
+PROFESSIONAL EXPERIENCE
+
+Software Developer
+WebTech Solutions
+2024 - Present
+
+- Developed web applications using Python and Django.
+- Designed and implemented REST APIs.
+- Worked with PostgreSQL databases.
+- Wrote SQL queries for application data.
+- Used Git for version control.
+- Debugged application issues.
+- Participated in software testing.
+- Deployed applications to AWS.
+- Collaborated with frontend and backend developers.
+
+TECHNICAL SKILLS
+
+Python
+Django
+REST APIs
+SQL
+PostgreSQL
+Git
+AWS
+Object-Oriented Programming
+Software Development
+
+SOFT SKILLS
+
+Problem Solving
+Communication
+Teamwork
+Attention to Detail

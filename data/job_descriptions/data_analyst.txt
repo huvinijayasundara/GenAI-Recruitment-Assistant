@@ -1,0 +1,41 @@
+JOB TITLE: Data Analyst
+
+COMPANY: Example Technology Company
+
+JOB TYPE: Full-time
+
+EXPERIENCE REQUIRED:
+1-3 years
+
+EDUCATION:
+Bachelor's degree in Computer Science, Information Technology,
+Statistics, Mathematics, Business Analytics, or a related field.
+
+REQUIRED TECHNICAL SKILLS:
+- Python
+- SQL
+- Microsoft Excel
+- Power BI
+- Data analysis
+- Data visualization
+
+PREFERRED SKILLS:
+- Pandas
+- NumPy
+- Tableau
+- Machine learning
+
+RESPONSIBILITIES:
+- Analyze business and operational data.
+- Develop reports and dashboards.
+- Write SQL queries to extract and transform data.
+- Use Python for data analysis.
+- Create Power BI dashboards.
+- Identify trends and patterns in business data.
+- Communicate analytical findings to stakeholders.
+
+SOFT SKILLS:
+- Analytical thinking
+- Communication
+- Problem solving
+- Teamwork

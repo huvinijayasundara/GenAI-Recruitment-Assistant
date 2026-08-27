@@ -1,0 +1,49 @@
+CANDIDATE 01
+DATA ANALYST
+
+PROFESSIONAL SUMMARY
+
+Data Analyst with 2 years of experience in business data analysis,
+reporting, data visualization, and dashboard development. Experienced
+in using Python, SQL, Microsoft Excel, Power BI, Pandas, and NumPy
+to transform data into actionable business insights.
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+ABC University
+2022
+
+PROFESSIONAL EXPERIENCE
+
+Data Analyst
+ABC Analytics
+2024 - Present
+
+- Analyzed business and operational datasets using Python and Pandas.
+- Created SQL queries to extract and transform data.
+- Developed interactive Power BI dashboards.
+- Prepared Excel reports for business stakeholders.
+- Cleaned and transformed datasets for analysis.
+- Identified trends and patterns in business data.
+- Presented analytical findings to management.
+- Used NumPy for numerical data analysis.
+
+TECHNICAL SKILLS
+
+Python
+SQL
+Microsoft Excel
+Power BI
+Pandas
+NumPy
+Data Analysis
+Data Visualization
+Tableau
+
+SOFT SKILLS
+
+Analytical Thinking
+Communication
+Problem Solving
+Teamwork

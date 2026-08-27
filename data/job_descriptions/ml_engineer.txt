@@ -1,0 +1,45 @@
+JOB TITLE: Machine Learning Engineer
+
+COMPANY: Example Technology Company
+
+JOB TYPE: Full-time
+
+EXPERIENCE REQUIRED:
+2-4 years
+
+EDUCATION:
+Bachelor's or Master's degree in Computer Science,
+Data Science, Artificial Intelligence, Statistics,
+or a related field.
+
+REQUIRED TECHNICAL SKILLS:
+- Python
+- Machine learning
+- SQL
+- Pandas
+- NumPy
+- Scikit-learn
+- Data preprocessing
+- Model evaluation
+
+PREFERRED SKILLS:
+- TensorFlow
+- PyTorch
+- Docker
+- AWS
+- MLOps
+
+RESPONSIBILITIES:
+- Develop machine learning models.
+- Prepare and preprocess datasets.
+- Evaluate model performance.
+- Perform feature engineering.
+- Develop predictive solutions.
+- Collaborate with data scientists and software engineers.
+- Document machine learning workflows.
+
+SOFT SKILLS:
+- Analytical thinking
+- Problem solving
+- Communication
+- Research skills

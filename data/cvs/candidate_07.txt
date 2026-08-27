@@ -1,0 +1,49 @@
+CANDIDATE 07
+DATA ANALYST
+
+PROFESSIONAL SUMMARY
+
+Data Analyst with 3 years of experience in data analysis,
+visualization, reporting, and business intelligence. Experienced
+with Python, SQL, Power BI, Tableau, Pandas, and Excel.
+
+EDUCATION
+
+Bachelor of Science in Statistics
+XYZ University
+2022
+
+PROFESSIONAL EXPERIENCE
+
+Data Analyst
+Insight Analytics
+2023 - Present
+
+- Analyzed customer and operational datasets.
+- Created SQL queries for data extraction.
+- Developed Power BI dashboards for management.
+- Created Tableau visualizations.
+- Used Python and Pandas for data analysis.
+- Cleaned and transformed large datasets.
+- Identified trends and patterns in business performance.
+- Presented analytical findings to stakeholders.
+- Prepared automated Excel reports.
+
+TECHNICAL SKILLS
+
+Python
+SQL
+Microsoft Excel
+Power BI
+Tableau
+Pandas
+NumPy
+Data Visualization
+Data Analysis
+
+SOFT SKILLS
+
+Analytical Thinking
+Communication
+Problem Solving
+Teamwork

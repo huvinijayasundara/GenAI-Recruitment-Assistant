@@ -1,0 +1,52 @@
+CANDIDATE 06
+BACKEND SOFTWARE ENGINEER
+
+PROFESSIONAL SUMMARY
+
+Backend Software Engineer with 4 years of experience building
+Python-based applications and REST APIs. Strong experience with
+FastAPI, PostgreSQL, Docker, AWS, Git, and object-oriented
+programming.
+
+EDUCATION
+
+Bachelor of Computer Science
+ABC University
+2021
+
+PROFESSIONAL EXPERIENCE
+
+Backend Software Engineer
+Cloud Systems Ltd
+2022 - Present
+
+- Developed REST APIs using Python and FastAPI.
+- Designed backend services using object-oriented programming.
+- Worked with PostgreSQL databases.
+- Developed database queries using SQL.
+- Containerized applications using Docker.
+- Deployed backend services to AWS.
+- Used Git for version control.
+- Developed unit and integration tests.
+- Debugged and optimized backend applications.
+- Participated in technical code reviews.
+
+TECHNICAL SKILLS
+
+Python
+FastAPI
+REST APIs
+SQL
+PostgreSQL
+Git
+Docker
+AWS
+Object-Oriented Programming
+Software Development
+
+SOFT SKILLS
+
+Problem Solving
+Communication
+Teamwork
+Attention to Detail

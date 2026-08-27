@@ -1,0 +1,44 @@
+CANDIDATE 04
+JUNIOR DATA ANALYST
+
+PROFESSIONAL SUMMARY
+
+Junior Data Analyst with 1 year of experience supporting reporting,
+data analysis, and business intelligence activities. Strong knowledge
+of Excel, SQL, Power BI, and basic Python.
+
+EDUCATION
+
+Bachelor of Business Analytics
+ABC University
+2023
+
+PROFESSIONAL EXPERIENCE
+
+Junior Data Analyst
+Business Analytics Co
+2025 - Present
+
+- Prepared weekly and monthly business reports.
+- Used Microsoft Excel for data analysis and reporting.
+- Created SQL queries to retrieve business data.
+- Developed basic Power BI dashboards.
+- Assisted senior analysts with data cleaning.
+- Identified simple trends in operational data.
+- Prepared presentations for internal stakeholders.
+
+TECHNICAL SKILLS
+
+Microsoft Excel
+SQL
+Power BI
+Python
+Data Analysis
+Data Visualization
+
+SOFT SKILLS
+
+Communication
+Problem Solving
+Teamwork
+Analytical Thinking

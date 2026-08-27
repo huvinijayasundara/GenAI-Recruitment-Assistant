@@ -1,0 +1,55 @@
+CANDIDATE 05
+MACHINE LEARNING ENGINEER
+
+PROFESSIONAL SUMMARY
+
+Machine Learning Engineer with 4 years of experience developing,
+training, evaluating, and deploying machine learning models.
+Experienced with Python, Scikit-learn, TensorFlow, PyTorch, Docker,
+AWS, and MLOps practices.
+
+EDUCATION
+
+Master of Science in Artificial Intelligence
+XYZ University
+2021
+
+PROFESSIONAL EXPERIENCE
+
+Senior Machine Learning Engineer
+AI Technologies Ltd
+2022 - Present
+
+- Developed machine learning models for predictive applications.
+- Built data preprocessing and feature engineering pipelines.
+- Developed deep learning models using TensorFlow and PyTorch.
+- Evaluated model performance using multiple evaluation metrics.
+- Containerized applications using Docker.
+- Deployed machine learning services using AWS.
+- Supported model monitoring and MLOps processes.
+- Worked with Pandas and NumPy for data processing.
+- Collaborated with data scientists and software engineers.
+
+TECHNICAL SKILLS
+
+Python
+Machine Learning
+Scikit-learn
+Pandas
+NumPy
+TensorFlow
+PyTorch
+Docker
+AWS
+MLOps
+SQL
+Data Preprocessing
+Model Evaluation
+
+SOFT SKILLS
+
+Problem Solving
+Analytical Thinking
+Communication
+Research
+Leadership

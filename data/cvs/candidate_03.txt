@@ -1,0 +1,48 @@
+CANDIDATE 03
+SOFTWARE ENGINEER
+
+PROFESSIONAL SUMMARY
+
+Software Engineer with 3 years of experience developing Python
+applications and REST APIs. Experienced in Django, SQL, Git,
+object-oriented programming, and software development.
+
+EDUCATION
+
+Bachelor of Science in Software Engineering
+ABC Institute of Technology
+2021
+
+PROFESSIONAL EXPERIENCE
+
+Software Engineer
+Tech Solutions Ltd
+2023 - Present
+
+- Developed web applications using Python and Django.
+- Built and maintained REST APIs.
+- Designed application components using object-oriented programming.
+- Worked with SQL databases.
+- Used Git for source code management.
+- Debugged and tested software applications.
+- Participated in code reviews.
+- Collaborated with software development teams.
+- Improved application performance and reliability.
+
+TECHNICAL SKILLS
+
+Python
+SQL
+Git
+Django
+REST APIs
+Object-Oriented Programming
+Software Development
+PostgreSQL
+
+SOFT SKILLS
+
+Problem Solving
+Communication
+Teamwork
+Attention to Detail

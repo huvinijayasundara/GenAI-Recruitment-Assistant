@@ -1,0 +1,52 @@
+CANDIDATE 02
+MACHINE LEARNING ENGINEER
+
+PROFESSIONAL SUMMARY
+
+Machine Learning Engineer with 3 years of experience developing
+machine learning models and predictive solutions. Strong background
+in Python, Pandas, NumPy, Scikit-learn, data preprocessing, and model
+evaluation.
+
+EDUCATION
+
+Bachelor of Science in Data Science
+XYZ University
+2021
+
+PROFESSIONAL EXPERIENCE
+
+Machine Learning Engineer
+DataTech Solutions
+2023 - Present
+
+- Developed machine learning models for business prediction tasks.
+- Performed data cleaning and preprocessing.
+- Used Pandas and NumPy for data manipulation.
+- Built classification and regression models using Scikit-learn.
+- Evaluated model performance using appropriate metrics.
+- Performed feature engineering.
+- Developed predictive analytics solutions.
+- Documented machine learning workflows.
+- Used SQL to retrieve training data.
+
+TECHNICAL SKILLS
+
+Python
+Machine Learning
+SQL
+Pandas
+NumPy
+Scikit-learn
+Data Preprocessing
+Model Evaluation
+Feature Engineering
+TensorFlow
+
+SOFT SKILLS
+
+Analytical Thinking
+Problem Solving
+Communication
+Research
+Teamwork

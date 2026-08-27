@@ -1,0 +1,54 @@
+CANDIDATE 08
+JUNIOR MACHINE LEARNING ENGINEER
+
+PROFESSIONAL SUMMARY
+
+Recent Data Science graduate with approximately 2 years of practical
+project and internship experience in machine learning and data
+analysis. Experienced with Python, Pandas, NumPy, and Scikit-learn.
+
+EDUCATION
+
+Bachelor of Science in Data Science
+ABC University
+2024
+
+PROFESSIONAL EXPERIENCE
+
+Machine Learning Intern
+AI Research Labs
+2024 - 2025
+
+- Prepared datasets for machine learning experiments.
+- Cleaned and transformed data using Pandas.
+- Used NumPy for numerical analysis.
+- Developed basic machine learning models using Scikit-learn.
+- Evaluated classification and regression models.
+- Performed exploratory data analysis.
+- Documented experiments and results.
+
+PROJECTS
+
+Customer Churn Prediction
+
+- Built a customer churn prediction model using Python.
+- Performed data preprocessing and feature engineering.
+- Evaluated model performance using standard metrics.
+
+TECHNICAL SKILLS
+
+Python
+Machine Learning
+Pandas
+NumPy
+Scikit-learn
+Data Preprocessing
+Model Evaluation
+SQL
+
+SOFT SKILLS
+
+Analytical Thinking
+Problem Solving
+Research
+Communication
