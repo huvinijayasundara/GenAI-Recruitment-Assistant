@@ -69,6 +69,43 @@ st.set_page_config(
 
 
 # ============================================================
+# USER-FRIENDLY PARSER STYLING
+# ============================================================
+
+st.markdown(
+    """
+    <style>
+
+        .parser-section-gap {
+            height: 0.8rem;
+        }
+
+        .parser-large-gap {
+            height: 1.2rem;
+        }
+
+        .parser-item {
+            margin-bottom: 0.18rem;
+            line-height: 1.4;
+        }
+
+        .parser-responsibility {
+            margin-bottom: 0.5rem;
+            line-height: 1.45;
+        }
+
+        .parser-label {
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
+
+# ============================================================
 # HEADER
 # ============================================================
 
@@ -92,6 +129,489 @@ st.info(
 
 if "results" not in st.session_state:
     st.session_state.results = []
+
+
+# ============================================================
+# HELPER FUNCTIONS
+# ============================================================
+
+def safe_list(value) -> list:
+    """
+    Return a list only when the supplied value is actually
+    a list. Otherwise return an empty list.
+    """
+
+    if isinstance(value, list):
+        return value
+
+    return []
+
+
+def get_experience_text(requirements: dict) -> str:
+    """
+    Convert parsed experience information into
+    recruiter-friendly text.
+    """
+
+    experience = requirements.get(
+        "experience",
+        {},
+    )
+
+    if not isinstance(
+        experience,
+        dict,
+    ):
+        experience = {}
+
+    minimum = experience.get(
+        "min"
+    )
+
+    maximum = experience.get(
+        "max"
+    )
+
+    if (
+        minimum is not None
+        and maximum is not None
+    ):
+        return f"{minimum}–{maximum} years"
+
+    if minimum is not None:
+        return f"{minimum}+ years"
+
+    if maximum is not None:
+        return f"Up to {maximum} years"
+
+    return "Not specified"
+
+
+def get_education_text(requirements: dict) -> str:
+    """
+    Convert parsed education information into
+    recruiter-friendly text.
+    """
+
+    education = requirements.get(
+        "education",
+        {},
+    )
+
+    if not isinstance(
+        education,
+        dict,
+    ):
+        education = {}
+
+    education_text = education.get(
+        "text"
+    )
+
+    education_required = education.get(
+        "required",
+        False,
+    )
+
+    if education_text:
+        return str(
+            education_text
+        )
+
+    if education_required:
+        return "Required"
+
+    return "Not specified"
+
+
+def clean_ai_response(
+    response,
+) -> str:
+    """
+    Clean Gemini's Markdown response for recruiter display.
+
+    Gemini is instructed to return Markdown rather than JSON.
+    This function only removes accidental Markdown code fences.
+    """
+
+    if response is None:
+        return ""
+
+    response = str(
+        response
+    ).strip()
+
+    # --------------------------------------------------------
+    # Remove accidental Markdown code fences
+    # --------------------------------------------------------
+
+    if response.startswith(
+        "```"
+    ):
+
+        lines = response.splitlines()
+
+        if lines:
+            lines = lines[1:]
+
+        if (
+            lines
+            and lines[-1].strip() == "```"
+        ):
+            lines = lines[:-1]
+
+        response = "\n".join(
+            lines
+        ).strip()
+
+    return response
+
+
+# ============================================================
+# USER-FRIENDLY PARSED JOB REQUIREMENTS
+# ============================================================
+
+def display_parsed_job_requirements(
+    requirements: dict,
+) -> None:
+    """
+    Display parsed job requirements in a clear,
+    recruiter-friendly format.
+
+    This only changes the visual presentation of
+    parsed requirements. It does not change the
+    underlying parser or scoring logic.
+    """
+
+    if not isinstance(
+        requirements,
+        dict,
+    ):
+
+        st.warning(
+            "Parsed job requirements are not available."
+        )
+
+        return
+
+    # ========================================================
+    # BASIC INFORMATION
+    # ========================================================
+
+    job_title = requirements.get(
+        "job_title",
+        "Job Title Not Specified",
+    )
+
+    company = requirements.get(
+        "company",
+        "Company Not Specified",
+    )
+
+    experience_text = get_experience_text(
+        requirements
+    )
+
+    # ========================================================
+    # REQUIREMENT LISTS
+    # ========================================================
+
+    required_skills = safe_list(
+        requirements.get(
+            "required_skills",
+            [],
+        )
+    )
+
+    preferred_skills = safe_list(
+        requirements.get(
+            "preferred_skills",
+            [],
+        )
+    )
+
+    soft_skills = safe_list(
+        requirements.get(
+            "soft_skills",
+            [],
+        )
+    )
+
+    responsibilities = safe_list(
+        requirements.get(
+            "responsibilities",
+            [],
+        )
+    )
+
+    # ========================================================
+    # JOB SUMMARY
+    # ========================================================
+
+    st.markdown(
+        f"### {job_title}"
+    )
+
+    st.caption(
+        f"🏢 {company}  •  "
+        f"💼 Experience: {experience_text}"
+    )
+
+    st.markdown(
+        '<div class="parser-section-gap"></div>',
+        unsafe_allow_html=True,
+    )
+
+    # ========================================================
+    # REQUIRED + PREFERRED SKILLS
+    # ========================================================
+
+    col1, col2 = st.columns(2)
+
+    with col1:
+
+        st.markdown(
+            "**🔴 Required Skills**"
+        )
+
+        if required_skills:
+
+            for skill in required_skills:
+
+                st.markdown(
+                    f'<div class="parser-item">• {skill}</div>',
+                    unsafe_allow_html=True,
+                )
+
+        else:
+
+            st.caption(
+                "None specified."
+            )
+
+    with col2:
+
+        st.markdown(
+            "**🟡 Preferred Skills**"
+        )
+
+        if preferred_skills:
+
+            for skill in preferred_skills:
+
+                st.markdown(
+                    f'<div class="parser-item">• {skill}</div>',
+                    unsafe_allow_html=True,
+                )
+
+        else:
+
+            st.caption(
+                "None specified."
+            )
+
+    # ========================================================
+    # GAP BETWEEN PREFERRED SKILLS AND EDUCATION
+    # ========================================================
+
+    st.markdown(
+        '<div class="parser-section-gap"></div>',
+        unsafe_allow_html=True,
+    )
+
+    # ========================================================
+    # SOFT SKILLS + EDUCATION
+    # ========================================================
+
+    col1, col2 = st.columns(2)
+
+    with col1:
+
+        st.markdown(
+            "**🤝 Soft Skills**"
+        )
+
+        if soft_skills:
+
+            for skill in soft_skills:
+
+                st.markdown(
+                    f'<div class="parser-item">• {skill}</div>',
+                    unsafe_allow_html=True,
+                )
+
+        else:
+
+            st.caption(
+                "None specified."
+            )
+
+    with col2:
+
+        st.markdown(
+            "**🎓 Education**"
+        )
+
+        education_text = get_education_text(
+            requirements
+        )
+
+        if education_text != "Not specified":
+
+            st.write(
+                education_text
+            )
+
+        else:
+
+            st.caption(
+                "Not specified."
+            )
+
+    # ========================================================
+    # GAP BETWEEN SOFT SKILLS AND RESPONSIBILITIES
+    # ========================================================
+
+    st.markdown(
+        '<div class="parser-large-gap"></div>',
+        unsafe_allow_html=True,
+    )
+
+    # ========================================================
+    # RESPONSIBILITIES
+    # ========================================================
+
+    st.markdown(
+        "**📝 Key Responsibilities**"
+    )
+
+    if responsibilities:
+
+        for index, responsibility in enumerate(
+            responsibilities,
+            start=1,
+        ):
+
+            if isinstance(
+                responsibility,
+                dict,
+            ):
+
+                text = responsibility.get(
+                    "requirement",
+                    responsibility.get(
+                        "text",
+                        str(responsibility),
+                    ),
+                )
+
+            else:
+
+                text = str(
+                    responsibility
+                )
+
+            st.markdown(
+                f'<div class="parser-responsibility">'
+                f'{index}. {text}'
+                f'</div>',
+                unsafe_allow_html=True,
+            )
+
+    else:
+
+        st.caption(
+            "None specified."
+        )
+
+    # ========================================================
+    # ADDITIONAL PARSED FIELDS
+    # ========================================================
+
+    known_fields = {
+        "job_title",
+        "company",
+        "experience",
+        "required_skills",
+        "preferred_skills",
+        "soft_skills",
+        "education",
+        "responsibilities",
+    }
+
+    additional_fields = {
+        key: value
+        for key, value in requirements.items()
+        if key not in known_fields
+    }
+
+    if additional_fields:
+
+        st.markdown(
+            '<div class="parser-section-gap"></div>',
+            unsafe_allow_html=True,
+        )
+
+        st.markdown(
+            "**📌 Additional Requirements**"
+        )
+
+        for key, value in additional_fields.items():
+
+            display_name = (
+                str(key)
+                .replace(
+                    "_",
+                    " ",
+                )
+                .title()
+            )
+
+            if isinstance(
+                value,
+                list,
+            ):
+
+                st.write(
+                    f"**{display_name}:**"
+                )
+
+                for item in value:
+
+                    st.markdown(
+                        f'<div class="parser-item">• {item}</div>',
+                        unsafe_allow_html=True,
+                    )
+
+            elif isinstance(
+                value,
+                dict,
+            ):
+
+                st.write(
+                    f"**{display_name}:**"
+                )
+
+                for sub_key, sub_value in value.items():
+
+                    sub_name = (
+                        str(sub_key)
+                        .replace(
+                            "_",
+                            " ",
+                        )
+                        .title()
+                    )
+
+                    st.write(
+                        f"• {sub_name}: {sub_value}"
+                    )
+
+            else:
+
+                st.write(
+                    f"**{display_name}:** {value}"
+                )
 
 
 # ============================================================
@@ -256,127 +776,101 @@ if job_requirements:
         "Detected Job Requirements"
     )
 
-    col1, col2, col3 = st.columns(3)
+    # ========================================================
+    # SUMMARY VALUES
+    # ========================================================
 
-    # --------------------------------------------------------
-    # JOB TITLE
-    # --------------------------------------------------------
+    experience = job_requirements.get(
+        "experience",
+        {},
+    )
 
-    with col1:
+    if not isinstance(
+        experience,
+        dict,
+    ):
+        experience = {}
 
-        st.caption(
-            "JOB TITLE"
+    required_skills = safe_list(
+        job_requirements.get(
+            "required_skills",
+            [],
+        )
+    )
+
+    preferred_skills = safe_list(
+        job_requirements.get(
+            "preferred_skills",
+            [],
+        )
+    )
+
+    responsibilities = safe_list(
+        job_requirements.get(
+            "responsibilities",
+            [],
+        )
+    )
+
+    # ========================================================
+    # SUMMARY METRICS
+    # ========================================================
+
+    summary_col1, summary_col2, summary_col3, summary_col4 = (
+        st.columns(4)
+    )
+
+    with summary_col1:
+
+        st.metric(
+            "Required Skills",
+            len(required_skills),
         )
 
-        st.write(
-            job_requirements.get(
-                "job_title",
-                "Not specified",
-            )
+    with summary_col2:
+
+        st.metric(
+            "Preferred Skills",
+            len(preferred_skills),
         )
 
-    # --------------------------------------------------------
-    # COMPANY
-    # --------------------------------------------------------
+    with summary_col3:
 
-    with col2:
-
-        st.caption(
-            "COMPANY"
+        st.metric(
+            "Responsibilities",
+            len(responsibilities),
         )
 
-        st.write(
-            job_requirements.get(
-                "company",
-                "Not specified",
-            )
-        )
-
-    # --------------------------------------------------------
-    # EXPERIENCE
-    # --------------------------------------------------------
-
-    with col3:
-
-        st.caption(
-            "EXPERIENCE"
-        )
-
-        experience = job_requirements.get(
-            "experience",
-            {},
-        )
-
-        if not isinstance(
-            experience,
-            dict,
-        ):
-            experience = {}
+    with summary_col4:
 
         minimum = experience.get(
-            "min",
-            "Not specified",
+            "min"
         )
 
-        maximum = experience.get(
-            "max",
-            "Not specified",
-        )
+        if minimum is not None:
 
-        st.write(
-            f"{minimum} - {maximum}"
-        )
+            st.metric(
+                "Min. Experience",
+                f"{minimum} yrs",
+            )
 
-    # --------------------------------------------------------
-    # FULL REQUIREMENTS
-    # --------------------------------------------------------
+        else:
+
+            st.metric(
+                "Min. Experience",
+                "Not specified",
+            )
+
+    # ========================================================
+    # USER-FRIENDLY PARSED REQUIREMENTS
+    # ========================================================
 
     with st.expander(
         "View Parsed Requirements"
     ):
 
-        st.write(
-            "**Required Skills**"
-        )
-
-        st.write(
-            job_requirements.get(
-                "required_skills",
-                [],
-            )
-        )
-
-        st.write(
-            "**Preferred Skills**"
-        )
-
-        st.write(
-            job_requirements.get(
-                "preferred_skills",
-                [],
-            )
-        )
-
-        st.write(
-            "**Responsibilities**"
-        )
-
-        st.write(
-            job_requirements.get(
-                "responsibilities",
-                [],
-            )
-        )
-
-        st.write(
-            "**Education**"
-        )
-
-        st.write(
-            job_requirements.get(
-                "education",
-                {},
-            )
+        display_parsed_job_requirements(
+            job_requirements
         )
 
 
@@ -409,53 +903,6 @@ analyze_button = st.button(
     type="primary",
     use_container_width=True,
 )
-
-
-# ============================================================
-# CLEAN GEMINI RESPONSE
-# ============================================================
-
-def clean_ai_response(
-    response,
-) -> str:
-    """
-    Clean Gemini's Markdown response for recruiter display.
-
-    Gemini is instructed to return Markdown rather than JSON.
-    This function only removes accidental Markdown code fences.
-    """
-
-    if response is None:
-        return ""
-
-    response = str(
-        response
-    ).strip()
-
-    # --------------------------------------------------------
-    # Remove accidental Markdown code fences
-    # --------------------------------------------------------
-
-    if response.startswith(
-        "```"
-    ):
-
-        lines = response.splitlines()
-
-        if lines:
-            lines = lines[1:]
-
-        if (
-            lines
-            and lines[-1].strip() == "```"
-        ):
-            lines = lines[:-1]
-
-        response = "\n".join(
-            lines
-        ).strip()
-
-    return response
 
 
 # ============================================================
